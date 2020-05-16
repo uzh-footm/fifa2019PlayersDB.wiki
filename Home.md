@@ -28,4 +28,3 @@ Club Logo not a function of a player, so we create another table with "club" whi
 4 - TABLEVE 
 
 ![](https://i.imgur.com/FP459jb.png)
-5 - DOCKER 
