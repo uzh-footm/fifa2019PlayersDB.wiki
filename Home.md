@@ -11,7 +11,7 @@ Usually datasets have data whose value is not always compatible for using and co
 
 - Columns that we removed:
     Special, Real Face, Body Type, Loaned From, Joined, Contract Valid Until, Potential, International Reputation,Weak Foot 
-  Apart from removing columns we cleaned also some of the data in existing columns such as removing money signs, letter M with 000000 in order to have as an number data type, lbs for weight, and many other steps which can be found in the description of the linked file [Clean data Steps](https://file.io/GQGlY4V9)
+  Apart from removing columns we cleaned also some of the data in existing columns such as removing money signs, letter M with 000000 in order to have as an number data type, lbs for weight, and many other steps which can be found in the description of the linked file [Clean data Steps](https://file.io/hOaq4kNz)
 
 ### Data Normalization 
 Database normalization is the process of structuring a relational database in accordance with a series of so-called normal forms in order to reduce data redundancy and improve data integrity
