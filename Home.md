@@ -25,6 +25,6 @@ Database normalization is the process of structuring a relational database in ac
 
     Club Logo not a function of a player, so we create another table with "club" which club logo is a function of club
 
-4 - TABLEVE 
+### Entity Relationship Diagram Table 
 
 ![](https://i.imgur.com/FP459jb.png)
