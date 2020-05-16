@@ -35,6 +35,5 @@ Usually datasets have data whose value is not always compatible for using and co
 
 4 - TABLEVE 
 
-!(image)[file:///Users/lundrimazemi/Desktop/ERD-PlayerDB.png]
-
+![](https://i.imgur.com/FP459jb.png)
 5 - DOCKER 
