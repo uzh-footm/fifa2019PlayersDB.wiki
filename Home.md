@@ -15,15 +15,15 @@ Usually datasets have data whose value is not always compatible for using and co
 
 ### Data Normalization 
 Database normalization is the process of structuring a relational database in accordance with a series of so-called normal forms in order to reduce data redundancy and improve data integrity
-1st Normal Form
+* 1st Normal Form
 
-There are two values at work rate for each player for example High/Medium, so we decided to remove one of the value
+    There are two values at work rate for each player for example High/Medium, so we decided to remove one of the value
 
-2nd Form 
+* 2nd Form 
 
-Flag not a function of player, so we create another table with nationality which flag is a function of nationality
+    Flag not a function of player, so we create another table with nationality which flag is a function of         nationality
 
-Club Logo not a function of a player, so we create another table with "club" which club logo is a function of club
+    Club Logo not a function of a player, so we create another table with "club" which club logo is a function of club
 
 4 - TABLEVE 
 
